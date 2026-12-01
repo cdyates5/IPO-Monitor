@@ -2,28 +2,28 @@
  "sources": {
   "calendar": {
    "ok": true,
-   "utc": "2026-11-28T03:54:43Z",
+   "utc": "2026-12-01T10:54:29Z",
    "message": "3 month(s) fetched",
-   "last_success_utc": "2026-11-28T03:54:43Z"
+   "last_success_utc": "2026-12-01T10:54:29Z"
   },
   "spy": {
    "ok": true,
-   "utc": "2026-11-28T03:54:46Z",
-   "message": "8 closes (latest 2026-11-25)",
-   "last_success_utc": "2026-11-28T03:54:46Z"
+   "utc": "2026-12-01T10:54:32Z",
+   "message": "10 closes (latest 2026-11-30)",
+   "last_success_utc": "2026-12-01T10:54:32Z"
   },
   "quotes": {
    "ok": true,
-   "utc": "2026-11-28T03:54:55Z",
-   "message": "SPCX: first 2026-06-12 @ 160.95, last 2026-11-25 @ 127.44; ANT: first 2026-11-19 @ 97.17, last 2026-11-25 @ 82.79",
-   "last_success_utc": "2026-11-28T03:54:55Z"
+   "utc": "2026-12-01T10:54:41Z",
+   "message": "SPCX: first 2026-06-12 @ 160.95, last 2026-11-30 @ 137.92; ANT: first 2026-11-19 @ 97.17, last 2026-11-30 @ 106.45",
+   "last_success_utc": "2026-12-01T10:54:41Z"
   },
   "ritter": {
    "ok": true,
-   "utc": "2026-11-28T03:54:56Z",
+   "utc": "2026-12-01T10:54:42Z",
    "message": "unchanged",
-   "last_success_utc": "2026-11-28T03:54:56Z"
+   "last_success_utc": "2026-12-01T10:54:42Z"
   }
  },
- "last_run_utc": "2026-11-28T03:54:56Z"
+ "last_run_utc": "2026-12-01T10:54:42Z"
 }
