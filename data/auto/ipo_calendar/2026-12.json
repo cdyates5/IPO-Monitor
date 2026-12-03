@@ -1,5 +1,15 @@
 {
  "month": "2026-12",
- "fetched_utc": "2026-12-01T10:54:28Z",
- "priced": []
+ "fetched_utc": "2026-12-03T21:32:55Z",
+ "priced": [
+  {
+   "ticker": "RACV",
+   "name": "Research Alliance Corp V",
+   "exchange": "NASDAQ Capital",
+   "price": "10.00",
+   "shares": "6,200,000",
+   "priced_date": "2026-12-02",
+   "offer_usd": 62000000.0
+  }
+ ]
 }
