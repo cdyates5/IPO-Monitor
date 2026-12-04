@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-03",
- "as_of_label": "3 Dec 2026",
- "generated_utc": "2026-12-03 21:33 UTC",
+ "as_of": "2026-12-04",
+ "as_of_label": "4 Dec 2026",
+ "generated_utc": "2026-12-04 11:03 UTC",
  "current_quarter": "Q4 2026",
  "window": "Q4 2026 – Q3 2027",
  "sp500_latest": {
-  "date": "2026-12-02",
-  "mktcap_tn": 66.32
+  "date": "2026-12-03",
+  "mktcap_tn": 66.35
  },
  "calibration": {
   "count_ratio": 0.6650519031141868,
@@ -3694,21 +3694,21 @@
    "nyse": 2,
    "nasdaq": 7,
    "mega_n": 1,
-   "base_mcap": 30.7,
-   "mega_mcap": 1389.7025474169197,
-   "mega_names": "Anthropic (ANT, Nasdaq) $1,390B first-day close",
-   "note": "QTD to 2026-12-03: 8 calendar deals, $1.4B (≈5.3 Ritter-eq., $9B mkt cap) + 30% of forecast (12 IPOs, $70B). Subdued tape: Fed hikes, 19-year-high Treasury yields, late-Q3 postponements (Oura, Holtec, Bamboo).",
+   "base_mcap": 29.9,
+   "mega_mcap": 1244.9675329942468,
+   "mega_names": "Anthropic (ANT, Nasdaq) $1,245B first-day close",
+   "note": "QTD to 2026-12-04: 8 calendar deals, $1.4B (≈5.3 Ritter-eq., $9B mkt cap) + 29% of forecast (12 IPOs, $70B). Subdued tape: Fed hikes, 19-year-high Treasury yields, late-Q3 postponements (Oura, Holtec, Bamboo).",
    "cal_count": 8,
    "cal_proceeds_bn": 1.44,
    "status": "in_progress",
-   "sp500": 66.32,
+   "sp500": 66.35,
    "mega_listed": true,
    "base_count": 9,
    "total_count": 10,
-   "total_mcap": 1420.4,
-   "base_ratio": 0.046,
-   "mega_ratio": 2.095,
-   "total_ratio": 2.142
+   "total_mcap": 1274.9,
+   "base_ratio": 0.045,
+   "mega_ratio": 1.876,
+   "total_ratio": 1.921
   },
   {
    "q": "Q1 2027",
@@ -3725,7 +3725,7 @@
    "cal_count": null,
    "cal_proceeds_bn": null,
    "status": "forecast",
-   "sp500": 66.32,
+   "sp500": 66.35,
    "mega_listed": null,
    "base_count": 12,
    "total_count": 12,
@@ -3749,14 +3749,14 @@
    "cal_count": null,
    "cal_proceeds_bn": null,
    "status": "forecast",
-   "sp500": 66.32,
+   "sp500": 66.35,
    "mega_listed": false,
    "base_count": 16,
    "total_count": 17,
    "total_mcap": 1345.0,
    "base_ratio": 0.143,
-   "mega_ratio": 1.885,
-   "total_ratio": 2.028
+   "mega_ratio": 1.884,
+   "total_ratio": 2.027
   },
   {
    "q": "Q3 2027",
@@ -3773,7 +3773,7 @@
    "cal_count": null,
    "cal_proceeds_bn": null,
    "status": "forecast",
-   "sp500": 66.32,
+   "sp500": 66.35,
    "mega_listed": null,
    "base_count": 14,
    "total_count": 14,
@@ -4234,7 +4234,7 @@
    "expected_quarter": "Q2 2026",
    "slipped": false,
    "mktcap_used_bn": 2110,
-   "current_mktcap_bn": 1883.6,
+   "current_mktcap_bn": 1836.6,
    "valuation_low_bn": null,
    "valuation_high_bn": null,
    "detail": "Priced $135 on 11 Jun 2026; first-day close $160.95 (+19%); ~13.1B shares -> ~$2.11T. $75B raised ($85.7B incl. greenshoe).",
@@ -4249,8 +4249,8 @@
    "quarter": "Q4 2026",
    "expected_quarter": "Q4 2026",
    "slipped": false,
-   "mktcap_used_bn": 1389.7025474169197,
-   "current_mktcap_bn": 1598.7,
+   "mktcap_used_bn": 1244.9675329942468,
+   "current_mktcap_bn": 1550.8,
    "valuation_low_bn": 1500,
    "valuation_high_bn": 2000,
    "detail": "Public S-1 filed 26 Oct 2026 (proposed Nasdaq: ANT); marketing reportedly from the week of 9 Nov; ~$75B raise expected; $1.5-2.0T listing range reported.",
@@ -4304,36 +4304,36 @@
   "sources": {
    "calendar": {
     "ok": true,
-    "utc": "2026-12-03T21:32:56Z",
+    "utc": "2026-12-04T11:03:03Z",
     "message": "3 month(s) fetched",
-    "last_success_utc": "2026-12-03T21:32:56Z"
+    "last_success_utc": "2026-12-04T11:03:03Z"
    },
    "spy": {
     "ok": true,
-    "utc": "2026-12-03T21:32:57Z",
-    "message": "7 closes (latest 2026-12-02)",
-    "last_success_utc": "2026-12-03T21:32:57Z"
+    "utc": "2026-12-04T11:03:06Z",
+    "message": "8 closes (latest 2026-12-03)",
+    "last_success_utc": "2026-12-04T11:03:06Z"
    },
    "quotes": {
     "ok": true,
-    "utc": "2026-12-03T21:33:03Z",
-    "message": "SPCX: first 2026-06-12 @ 160.95, last 2026-12-02 @ 139.87; ANT: first 2026-11-19 @ 97.17, last 2026-12-02 @ 111.78",
-    "last_success_utc": "2026-12-03T21:33:03Z"
+    "utc": "2026-12-04T11:03:13Z",
+    "message": "SPCX: first 2026-06-12 @ 160.95, last 2026-12-03 @ 138.74; ANT: first 2026-11-19 @ 97.17, last 2026-12-03 @ 121.04",
+    "last_success_utc": "2026-12-04T11:03:13Z"
    },
    "ritter": {
     "ok": true,
-    "utc": "2026-12-03T21:33:04Z",
-    "message": "CHANGED since last check",
-    "last_success_utc": "2026-12-03T21:33:04Z"
+    "utc": "2026-12-04T11:03:14Z",
+    "message": "unchanged",
+    "last_success_utc": "2026-12-04T11:03:14Z"
    }
   },
-  "last_run_utc": "2026-12-03T21:33:04Z"
+  "last_run_utc": "2026-12-04T11:03:14Z"
  },
  "ritter_watch": {
   "url": "https://site.warrington.ufl.edu/ritter/files/IPO-Statistics.pdf",
   "sha256": "ab53ca62c12aa462f09e4e6d7b1ad685ae548467413f5879a956b14a669f4f41",
   "bytes": 1361114,
-  "checked_utc": "2026-12-03T21:33:04Z",
+  "checked_utc": "2026-12-04T11:03:14Z",
   "changed_utc": "2026-12-03T21:33:04Z",
   "edition_in_manual": "5 Oct 2026"
  },
