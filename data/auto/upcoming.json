@@ -1,14 +1,4 @@
 {
- "fetched_utc": "2026-12-04T11:03:03Z",
- "rows": [
-  {
-   "ticker": "FBLLU",
-   "name": "Football Manager SPAC Inc.",
-   "exchange": "NASDAQ Global",
-   "price_range": "10.00",
-   "shares": "10,000,000",
-   "expected_date": "2026-12-04",
-   "offer_usd": 115000000.0
-  }
- ]
+ "fetched_utc": "2026-12-05T03:38:32Z",
+ "rows": []
 }
