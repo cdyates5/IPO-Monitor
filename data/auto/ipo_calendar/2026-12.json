@@ -1,7 +1,16 @@
 {
  "month": "2026-12",
- "fetched_utc": "2026-12-03T21:32:55Z",
+ "fetched_utc": "2026-12-08T07:40:51Z",
  "priced": [
+  {
+   "ticker": "FBLLU",
+   "name": "Football Manager SPAC Inc.",
+   "exchange": "NASDAQ Global",
+   "price": "10.00",
+   "shares": "8,000,000",
+   "priced_date": "2026-12-04",
+   "offer_usd": 80000000.0
+  },
   {
    "ticker": "RACV",
    "name": "Research Alliance Corp V",
