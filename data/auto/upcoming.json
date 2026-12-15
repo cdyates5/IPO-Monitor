@@ -1,4 +1,14 @@
 {
- "fetched_utc": "2026-12-12T11:51:01Z",
- "rows": []
+ "fetched_utc": "2026-12-15T16:01:37Z",
+ "rows": [
+  {
+   "ticker": "KACQU",
+   "name": "Kartoon Studios Acquisition Corp",
+   "exchange": "NYSE",
+   "price_range": "10.00",
+   "shares": "11,500,000",
+   "expected_date": "2026-12-16",
+   "offer_usd": 132250000.0
+  }
+ ]
 }
