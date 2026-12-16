@@ -4,23 +4,23 @@
   "conflict": false,
   "first_date": "2026-06-12",
   "first_close": 160.95,
-  "last_date": "2026-12-14",
-  "last_close": 146.95,
-  "market_cap": 2008367701287.0,
-  "previous_close": 146.95,
+  "last_date": "2026-12-15",
+  "last_close": 149.25,
+  "market_cap": 2041233875463.0,
+  "previous_close": 149.25,
   "exchange": "NASDAQ-GS",
-  "checked_utc": "2026-12-15T16:01:42Z"
+  "checked_utc": "2026-12-16T09:50:29Z"
  },
  "ANT": {
   "trading": true,
   "conflict": false,
   "first_date": "2026-11-19",
   "first_close": 97.17,
-  "last_date": "2026-12-14",
-  "last_close": 123.21,
-  "market_cap": 1698591836043.0,
-  "previous_close": 123.21,
+  "last_date": "2026-12-15",
+  "last_close": 129.22,
+  "market_cap": 1770110100756.0,
+  "previous_close": 129.22,
   "exchange": "NASDAQ-GS",
-  "checked_utc": "2026-12-15T16:02:17Z"
+  "checked_utc": "2026-12-16T09:50:34Z"
  }
 }
