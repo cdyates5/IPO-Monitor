@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T09:50:21Z",
+ "fetched_utc": "2026-12-17T02:23:06Z",
  "rows": [
   {
    "ticker": "KACQU",
@@ -8,7 +8,7 @@
    "price_range": "10.00",
    "shares": "11,500,000",
    "expected_date": "2026-12-16",
-   "offer_usd": 132250000.0
+   "offer_usd": 115000000.0
   }
  ]
 }
