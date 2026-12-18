@@ -1,29 +1,29 @@
 {
  "sources": {
   "calendar": {
-   "ok": true,
-   "utc": "2026-12-17T02:23:06Z",
-   "message": "3 month(s) fetched",
+   "ok": false,
+   "utc": "2026-12-18T01:31:21Z",
+   "message": "GET https://api.nasdaq.com/api/ipo/calendar?date=2026-10 failed after 3 tries: The read operation timed out",
    "last_success_utc": "2026-12-17T02:23:06Z"
   },
   "spy": {
-   "ok": true,
-   "utc": "2026-12-17T02:23:15Z",
-   "message": "7 closes (latest 2026-12-15)",
+   "ok": false,
+   "utc": "2026-12-18T01:33:03Z",
+   "message": "GET https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-05&todate=2026-12-18&limit=9999 failed after 3 tries: The read operation timed out",
    "last_success_utc": "2026-12-17T02:23:15Z"
   },
   "quotes": {
-   "ok": true,
-   "utc": "2026-12-17T02:23:51Z",
-   "message": "SPCX: first 2026-06-12 @ 160.95, last 2026-12-16 @ 147.21; ANT: first 2026-11-19 @ 97.17, last 2026-12-16 @ 131.4",
+   "ok": false,
+   "utc": "2026-12-18T01:34:46Z",
+   "message": "GET https://api.nasdaq.com/api/quote/SPCX/summary?assetclass=stocks failed after 3 tries: The read operation timed out",
    "last_success_utc": "2026-12-17T02:23:51Z"
   },
   "ritter": {
    "ok": true,
-   "utc": "2026-12-17T02:23:51Z",
+   "utc": "2026-12-18T01:34:47Z",
    "message": "CHANGED since last check",
-   "last_success_utc": "2026-12-17T02:23:51Z"
+   "last_success_utc": "2026-12-18T01:34:47Z"
   }
  },
- "last_run_utc": "2026-12-17T02:23:51Z"
+ "last_run_utc": "2026-12-18T01:34:47Z"
 }
