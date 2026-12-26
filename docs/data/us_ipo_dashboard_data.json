@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-25",
- "as_of_label": "25 Dec 2026",
- "generated_utc": "2026-12-25 02:38 UTC",
+ "as_of": "2026-12-26",
+ "as_of_label": "26 Dec 2026",
+ "generated_utc": "2026-12-26 02:25 UTC",
  "current_quarter": "Q4 2026",
  "window": "Q4 2026 – Q3 2027",
  "sp500_latest": {
@@ -3694,10 +3694,10 @@
    "nyse": 1,
    "nasdaq": 5,
    "mega_n": 1,
-   "base_mcap": 13.9,
+   "base_mcap": 13.2,
    "mega_mcap": 1285.2858321049414,
    "mega_names": "Anthropic (ANT, Nasdaq) $1,285B first-day close",
-   "note": "QTD to 2026-12-25: 8 calendar deals, $1.4B (≈5.3 Ritter-eq., $9B mkt cap) + 7% of forecast (12 IPOs, $70B). Subdued tape: Fed hikes, 19-year-high Treasury yields, late-Q3 postponements (Oura, Holtec, Bamboo).",
+   "note": "QTD to 2026-12-26: 8 calendar deals, $1.4B (≈5.3 Ritter-eq., $9B mkt cap) + 5% of forecast (12 IPOs, $70B). Subdued tape: Fed hikes, 19-year-high Treasury yields, late-Q3 postponements (Oura, Holtec, Bamboo).",
    "cal_count": 8,
    "cal_proceeds_bn": 1.44,
    "status": "in_progress",
@@ -3705,10 +3705,10 @@
    "mega_listed": true,
    "base_count": 6,
    "total_count": 7,
-   "total_mcap": 1299.2,
-   "base_ratio": 0.022,
+   "total_mcap": 1298.5,
+   "base_ratio": 0.021,
    "mega_ratio": 2.08,
-   "total_ratio": 2.102
+   "total_ratio": 2.101
   },
   {
    "q": "Q1 2027",
@@ -4304,36 +4304,36 @@
   "sources": {
    "calendar": {
     "ok": false,
-    "utc": "2026-12-25T02:35:10Z",
+    "utc": "2026-12-26T02:21:40Z",
     "message": "GET https://api.nasdaq.com/api/ipo/calendar?date=2026-10 failed after 3 tries: The read operation timed out",
     "last_success_utc": "2026-12-17T02:23:06Z"
    },
    "spy": {
     "ok": false,
-    "utc": "2026-12-25T02:36:53Z",
-    "message": "GET https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-05&todate=2026-12-25&limit=9999 failed after 3 tries: The read operation timed out",
+    "utc": "2026-12-26T02:23:22Z",
+    "message": "GET https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-05&todate=2026-12-26&limit=9999 failed after 3 tries: The read operation timed out",
     "last_success_utc": "2026-12-17T02:23:15Z"
    },
    "quotes": {
     "ok": false,
-    "utc": "2026-12-25T02:38:35Z",
+    "utc": "2026-12-26T02:25:04Z",
     "message": "GET https://api.nasdaq.com/api/quote/SPCX/summary?assetclass=stocks failed after 3 tries: The read operation timed out",
     "last_success_utc": "2026-12-17T02:23:51Z"
    },
    "ritter": {
     "ok": true,
-    "utc": "2026-12-25T02:38:35Z",
+    "utc": "2026-12-26T02:25:05Z",
     "message": "unchanged",
-    "last_success_utc": "2026-12-25T02:38:35Z"
+    "last_success_utc": "2026-12-26T02:25:05Z"
    }
   },
-  "last_run_utc": "2026-12-25T02:38:35Z"
+  "last_run_utc": "2026-12-26T02:25:05Z"
  },
  "ritter_watch": {
   "url": "https://site.warrington.ufl.edu/ritter/files/IPO-Statistics.pdf",
   "sha256": "cd9ecd48f41aed35eaeed05a65b99e936faf10dfb23510d81fda7e17d393ef0c",
   "bytes": 1361066,
-  "checked_utc": "2026-12-25T02:38:35Z",
+  "checked_utc": "2026-12-26T02:25:05Z",
   "changed_utc": "2026-12-23T02:22:09Z",
   "edition_in_manual": "5 Oct 2026"
  },
