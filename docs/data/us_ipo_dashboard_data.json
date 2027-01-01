@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-31",
- "as_of_label": "31 Dec 2026",
- "generated_utc": "2026-12-31 02:45 UTC",
- "current_quarter": "Q4 2026",
- "window": "Q4 2026 – Q3 2027",
+ "as_of": "2027-01-01",
+ "as_of_label": "1 Jan 2027",
+ "generated_utc": "2027-01-01 02:48 UTC",
+ "current_quarter": "Q1 2027",
+ "window": "Q1 2027 – Q4 2027",
  "sp500_latest": {
   "date": "2026-12-15",
   "mktcap_tn": 61.8
@@ -3697,10 +3697,10 @@
    "base_mcap": 9.4,
    "mega_mcap": 1285.2858321049414,
    "mega_names": "Anthropic (ANT, Nasdaq) $1,285B first-day close",
-   "note": "QTD to 2026-12-31: 8 calendar deals, $1.4B (≈5.3 Ritter-eq., $9B mkt cap) + 0% of forecast (12 IPOs, $70B). Subdued tape: Fed hikes, 19-year-high Treasury yields, late-Q3 postponements (Oura, Holtec, Bamboo).",
+   "note": "8 calendar deals, $1.4B base proceeds; largest: LYCA $0.3B, CTY $0.2B, WWB $0.2B",
    "cal_count": 8,
    "cal_proceeds_bn": 1.44,
-   "status": "in_progress",
+   "status": "actual",
    "sp500": 61.8,
    "mega_listed": true,
    "base_count": 5,
@@ -3718,21 +3718,21 @@
    "nyse": 4,
    "nasdaq": 8,
    "mega_n": 0,
-   "base_mcap": 65.0,
+   "base_mcap": 64.3,
    "mega_mcap": 0.0,
    "mega_names": "",
-   "note": "Seasonally soft Q1.",
+   "note": "QTD to 2027-01-01: 0 calendar deals, $0.0B (≈0.0 Ritter-eq., $0B mkt cap) + 99% of forecast (12 IPOs, $65B). Seasonally soft Q1.",
    "cal_count": null,
    "cal_proceeds_bn": null,
-   "status": "forecast",
+   "status": "in_progress",
    "sp500": 61.8,
    "mega_listed": null,
    "base_count": 12,
    "total_count": 12,
-   "total_mcap": 65.0,
-   "base_ratio": 0.105,
+   "total_mcap": 64.3,
+   "base_ratio": 0.104,
    "mega_ratio": 0.0,
-   "total_ratio": 0.105
+   "total_ratio": 0.104
   },
   {
    "q": "Q2 2027",
@@ -3781,6 +3781,30 @@
    "base_ratio": 0.129,
    "mega_ratio": 0.0,
    "total_ratio": 0.129
+  },
+  {
+   "q": "Q4 2027",
+   "y": 2027,
+   "qn": 4,
+   "alloc": "",
+   "nyse": 5,
+   "nasdaq": 8,
+   "mega_n": 0,
+   "base_mcap": 75.0,
+   "mega_mcap": 0.0,
+   "mega_names": "",
+   "note": "Default base case: near the 2024-26 quarterly run-rate.",
+   "cal_count": null,
+   "cal_proceeds_bn": null,
+   "status": "forecast",
+   "sp500": 61.8,
+   "mega_listed": null,
+   "base_count": 13,
+   "total_count": 13,
+   "total_mcap": 75.0,
+   "base_ratio": 0.121,
+   "mega_ratio": 0.0,
+   "total_ratio": 0.121
   }
  ],
  "calendar_quarters": [
@@ -4304,40 +4328,42 @@
   "sources": {
    "calendar": {
     "ok": false,
-    "utc": "2026-12-31T02:41:52Z",
-    "message": "GET https://api.nasdaq.com/api/ipo/calendar?date=2026-10 failed after 3 tries: The read operation timed out",
+    "utc": "2027-01-01T02:44:55Z",
+    "message": "GET https://api.nasdaq.com/api/ipo/calendar?date=2026-11 failed after 3 tries: The read operation timed out",
     "last_success_utc": "2026-12-17T02:23:06Z"
    },
    "spy": {
     "ok": false,
-    "utc": "2026-12-31T02:43:34Z",
-    "message": "GET https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-05&todate=2026-12-31&limit=9999 failed after 3 tries: The read operation timed out",
+    "utc": "2027-01-01T02:46:37Z",
+    "message": "GET https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-05&todate=2027-01-01&limit=9999 failed after 3 tries: The read operation timed out",
     "last_success_utc": "2026-12-17T02:23:15Z"
    },
    "quotes": {
     "ok": false,
-    "utc": "2026-12-31T02:45:17Z",
+    "utc": "2027-01-01T02:48:19Z",
     "message": "GET https://api.nasdaq.com/api/quote/SPCX/summary?assetclass=stocks failed after 3 tries: The read operation timed out",
     "last_success_utc": "2026-12-17T02:23:51Z"
    },
    "ritter": {
     "ok": true,
-    "utc": "2026-12-31T02:45:17Z",
+    "utc": "2027-01-01T02:48:20Z",
     "message": "unchanged",
-    "last_success_utc": "2026-12-31T02:45:17Z"
+    "last_success_utc": "2027-01-01T02:48:20Z"
    }
   },
-  "last_run_utc": "2026-12-31T02:45:17Z"
+  "last_run_utc": "2027-01-01T02:48:20Z"
  },
  "ritter_watch": {
   "url": "https://site.warrington.ufl.edu/ritter/files/IPO-Statistics.pdf",
   "sha256": "cd9ecd48f41aed35eaeed05a65b99e936faf10dfb23510d81fda7e17d393ef0c",
   "bytes": 1361066,
-  "checked_utc": "2026-12-31T02:45:17Z",
+  "checked_utc": "2027-01-01T02:48:20Z",
   "changed_utc": "2026-12-23T02:22:09Z",
   "edition_in_manual": "5 Oct 2026"
  },
- "warnings": [],
+ "warnings": [
+  "no forecast entry for Q4 2027; using forecast.default"
+ ],
  "notes": [
   {
    "section": "Universe",
