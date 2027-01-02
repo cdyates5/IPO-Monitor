@@ -1,7 +1,7 @@
 {
- "as_of": "2027-01-01",
- "as_of_label": "1 Jan 2027",
- "generated_utc": "2027-01-01 02:48 UTC",
+ "as_of": "2027-01-02",
+ "as_of_label": "2 Jan 2027",
+ "generated_utc": "2027-01-02 02:46 UTC",
  "current_quarter": "Q1 2027",
  "window": "Q1 2027 – Q4 2027",
  "sp500_latest": {
@@ -3718,10 +3718,10 @@
    "nyse": 4,
    "nasdaq": 8,
    "mega_n": 0,
-   "base_mcap": 64.3,
+   "base_mcap": 63.6,
    "mega_mcap": 0.0,
    "mega_names": "",
-   "note": "QTD to 2027-01-01: 0 calendar deals, $0.0B (≈0.0 Ritter-eq., $0B mkt cap) + 99% of forecast (12 IPOs, $65B). Seasonally soft Q1.",
+   "note": "QTD to 2027-01-02: 0 calendar deals, $0.0B (≈0.0 Ritter-eq., $0B mkt cap) + 98% of forecast (12 IPOs, $65B). Seasonally soft Q1.",
    "cal_count": null,
    "cal_proceeds_bn": null,
    "status": "in_progress",
@@ -3729,10 +3729,10 @@
    "mega_listed": null,
    "base_count": 12,
    "total_count": 12,
-   "total_mcap": 64.3,
-   "base_ratio": 0.104,
+   "total_mcap": 63.6,
+   "base_ratio": 0.103,
    "mega_ratio": 0.0,
-   "total_ratio": 0.104
+   "total_ratio": 0.103
   },
   {
    "q": "Q2 2027",
@@ -4328,36 +4328,36 @@
   "sources": {
    "calendar": {
     "ok": false,
-    "utc": "2027-01-01T02:44:55Z",
+    "utc": "2027-01-02T02:43:22Z",
     "message": "GET https://api.nasdaq.com/api/ipo/calendar?date=2026-11 failed after 3 tries: The read operation timed out",
     "last_success_utc": "2026-12-17T02:23:06Z"
    },
    "spy": {
     "ok": false,
-    "utc": "2027-01-01T02:46:37Z",
-    "message": "GET https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-05&todate=2027-01-01&limit=9999 failed after 3 tries: The read operation timed out",
+    "utc": "2027-01-02T02:45:05Z",
+    "message": "GET https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2026-12-05&todate=2027-01-02&limit=9999 failed after 3 tries: The read operation timed out",
     "last_success_utc": "2026-12-17T02:23:15Z"
    },
    "quotes": {
     "ok": false,
-    "utc": "2027-01-01T02:48:19Z",
+    "utc": "2027-01-02T02:46:47Z",
     "message": "GET https://api.nasdaq.com/api/quote/SPCX/summary?assetclass=stocks failed after 3 tries: The read operation timed out",
     "last_success_utc": "2026-12-17T02:23:51Z"
    },
    "ritter": {
     "ok": true,
-    "utc": "2027-01-01T02:48:20Z",
+    "utc": "2027-01-02T02:46:48Z",
     "message": "unchanged",
-    "last_success_utc": "2027-01-01T02:48:20Z"
+    "last_success_utc": "2027-01-02T02:46:48Z"
    }
   },
-  "last_run_utc": "2027-01-01T02:48:20Z"
+  "last_run_utc": "2027-01-02T02:46:48Z"
  },
  "ritter_watch": {
   "url": "https://site.warrington.ufl.edu/ritter/files/IPO-Statistics.pdf",
   "sha256": "cd9ecd48f41aed35eaeed05a65b99e936faf10dfb23510d81fda7e17d393ef0c",
   "bytes": 1361066,
-  "checked_utc": "2027-01-01T02:48:20Z",
+  "checked_utc": "2027-01-02T02:46:48Z",
   "changed_utc": "2026-12-23T02:22:09Z",
   "edition_in_manual": "5 Oct 2026"
  },
